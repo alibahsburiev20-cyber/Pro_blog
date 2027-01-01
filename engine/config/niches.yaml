@@ -1,0 +1,62 @@
+# NicheRadar engine configuration.
+# Daily job scans these keywords on YouTube (via yt-dlp, no API key) and
+# writes data/niches.json, data/channels.json, data/gaps.json.
+#
+# Keep the list focused: every keyword costs time and risks rate limits.
+# Add/remove niches here — no code changes needed.
+
+settings:
+  max_age_days: 30            # only consider videos newer than this
+  max_results_per_keyword: 20 # ytsearch size per keyword
+  max_channels: 50            # how many breakout channels to export
+  top_videos_for_comments: 3  # mine pain points from these per niche
+  comments_per_video: 30
+
+niches:
+  - name: "AI Tools & Automation"
+    geo: "US"
+    lang: "en"
+    keywords:
+      - "AI tools tutorial"
+      - "best AI apps 2026"
+      - "ChatGPT automation workflow"
+
+  - name: "Personal Finance & Investing"
+    geo: "US"
+    lang: "en"
+    keywords:
+      - "investing for beginners 2026"
+      - "best index funds beginner"
+      - "personal finance mistakes"
+
+  - name: "Coding & Programming"
+    geo: "US"
+    lang: "en"
+    keywords:
+      - "learn programming in 2026"
+      - "coding projects beginners"
+      - "AI coding tools tutorial"
+
+  - name: "Fitness & Health"
+    geo: "US"
+    lang: "en"
+    keywords:
+      - "beginner home workout routine"
+      - "weight loss tips evidence based"
+      - "morning routine habits"
+
+  - name: "Tech Reviews & Gadgets"
+    geo: "US"
+    lang: "en"
+    keywords:
+      - "best budget gadgets review"
+      - "smart home setup 2026"
+      - "phone accessories worth buying"
+
+  - name: "Cooking & Food"
+    geo: "US"
+    lang: "en"
+    keywords:
+      - "easy dinner recipes weeknight"
+      - "meal prep beginners"
+      - "high protein recipes simple"
