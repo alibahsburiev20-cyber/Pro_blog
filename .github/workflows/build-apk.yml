@@ -37,6 +37,15 @@ jobs:
         working-directory: android
         run: ./gradlew assembleDebug assembleRelease --stacktrace
 
+      - name: Upload build reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-reports
+          path: |
+            android/app/build/reports/**
+            android/app/build/outputs/logs/**
+
       - uses: actions/upload-artifact@v4
         with:
           name: app-debug
