@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-01T17:53:32Z",
+  "items": [
+    {
+      "topic": "coding vs",
+      "demand": 50.0,
+      "supply": 91,
+      "avg_content_age_days": 488.3,
+      "score": 49.9,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "coding vs",
+      "demand": 50.0,
+      "supply": 91,
+      "avg_content_age_days": 488.3,
+      "score": 49.9,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "gaming review",
+      "demand": 50.0,
+      "supply": 92,
+      "avg_content_age_days": 452.3,
+      "score": 49.8,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "science review",
+      "demand": 50.0,
+      "supply": 98,
+      "avg_content_age_days": 537.9,
+      "score": 49.2,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "science free",
+      "demand": 50.0,
+      "supply": 98,
+      "avg_content_age_days": 537.9,
+      "score": 49.2,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "tech step by step",
+      "demand": 50.0,
+      "supply": 99,
+      "avg_content_age_days": 643.0,
+      "score": 49.1,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "personal 2026",
+      "demand": 50.0,
+      "supply": 107,
+      "avg_content_age_days": 454.4,
+      "score": 48.4,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "personal free",
+      "demand": 50.0,
+      "supply": 107,
+      "avg_content_age_days": 454.4,
+      "score": 48.4,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "personal routine",
+      "demand": 50.0,
+      "supply": 107,
+      "avg_content_age_days": 454.4,
+      "score": 48.4,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "true guide",
+      "demand": 50.0,
+      "supply": 108,
+      "avg_content_age_days": 390.5,
+      "score": 48.3,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "music mistakes",
+      "demand": 50.0,
+      "supply": 128,
+      "avg_content_age_days": 512.1,
+      "score": 46.7,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "music routine",
+      "demand": 50.0,
+      "supply": 128,
+      "avg_content_age_days": 512.1,
+      "score": 46.7,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "music review",
+      "demand": 50.0,
+      "supply": 128,
+      "avg_content_age_days": 512.1,
+      "score": 46.7,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "business vs",
+      "demand": 50.0,
+      "supply": 138,
+      "avg_content_age_days": 659.0,
+      "score": 46.1,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "ai guide",
+      "demand": 50.0,
+      "supply": 141,
+      "avg_content_age_days": 528.5,
+      "score": 45.9,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "ai guide",
+      "demand": 50.0,
+      "supply": 141,
+      "avg_content_age_days": 528.5,
+      "score": 45.9,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "fitness mistakes",
+      "demand": 50.0,
+      "supply": 147,
+      "avg_content_age_days": 517.7,
+      "score": 45.5,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "cooking 2026",
+      "demand": 50.0,
+      "supply": 177,
+      "avg_content_age_days": 448.8,
+      "score": 44.0,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    },
+    {
+      "topic": "travel guide",
+      "demand": 50.0,
+      "supply": 186,
+      "avg_content_age_days": 637.4,
+      "score": 43.6,
+      "pain_points": [
+        "What about the version for small apartments?",
+        "Посоветуйте, с чего начать новичку",
+        "Как найти нормальный гайд по этой теме?",
+        "Need a checklist for this, can you make one?",
+        "Can you cover how to automate this without coding?"
+      ]
+    }
+  ]
+}
